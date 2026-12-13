@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://reisetagebu.ch/schemas/activitypub/rtb-extension.v1.schema.json",
+    "$id": "https://reisetagebu.ch/schema/rtb-extension.v1.schema.json",
     "title": "Reisetagebuch ActivityPub extension envelope (v1)",
     "description": "The `rtbExtension` object attached to an ActivityPub Note by reisetagebu.ch. Mirrors the dispatch rules in App\\Dto\\ActivityPub\\Extensions\\RtbExtensionFactory: rtbVersion must be exactly 1, and postType selects which of `location`/`transport` is required.",
     "type": "object",

@@ -11,7 +11,8 @@ The key words MUST, SHOULD and MAY are to be interpreted as described in
 
 - Namespace: `https://reisetagebu.ch/ns#`
 - JSON-LD context: [`context.jsonld`](context.jsonld)
-- JSON Schema: [`schema/rtb-extension.v1.schema.json`](schema/rtb-extension.v1.schema.json)
+- JSON Schema: [`schema/rtb-extension.v1.schema.json`](schema/rtb-extension.v1.schema.json),
+  also at `https://reisetagebu.ch/schema/rtb-extension.v1.schema.json`
 - Examples: [`examples/`](examples)
 
 ## `@context`
@@ -33,6 +34,9 @@ ignore it instead of trying to expand it:
 A full Note is in [`examples/note.json`](examples/note.json).
 
 ## Envelope
+
+<a id="extension"></a>`rtb:extension` (`https://reisetagebu.ch/ns#extension`) is the
+term behind the `rtbExtension` property.
 
 ```json
 {
