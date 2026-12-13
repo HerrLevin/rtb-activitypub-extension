@@ -1,0 +1,31 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "rtb": "https://reisetagebu.ch/ns#",
+      "rtbExtension": { "@id": "rtb:extension", "@type": "@json" }
+    }
+  ],
+  "id": "https://example.social/posts/1",
+  "type": "Note",
+  "attributedTo": "https://example.social/users/alice",
+  "published": "2026-01-01T10:00:00Z",
+  "to": ["https://www.w3.org/ns/activitystreams#Public"],
+  "content": "<p>Coffee before the train.</p><p>📍 Berlin Hbf</p>",
+  "rtbExtension": {
+    "rtbVersion": 1,
+    "postType": "location",
+    "body": "Coffee before the train.",
+    "location": {
+      "id": "loc-1",
+      "name": "Berlin Hbf",
+      "latitude": 52.525,
+      "longitude": 13.369,
+      "emoji": "🚉",
+      "tags": [],
+      "identifiers": [],
+      "travelReason": null,
+      "visitedAt": "2026-01-01T10:00:00+00:00"
+    }
+  }
+}

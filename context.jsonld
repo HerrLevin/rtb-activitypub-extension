@@ -1,0 +1,6 @@
+{
+  "@context": {
+    "rtb": "https://reisetagebu.ch/ns#",
+    "rtbExtension": { "@id": "rtb:extension", "@type": "@json" }
+  }
+}

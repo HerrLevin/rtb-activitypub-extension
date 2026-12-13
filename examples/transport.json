@@ -1,0 +1,64 @@
+{
+  "rtbVersion": 1,
+  "postType": "transport",
+  "body": null,
+  "transport": {
+    "originStop": {
+      "id": "stop-1",
+      "name": "Berlin Hbf",
+      "location": {
+        "id": "loc-1",
+        "name": "Berlin Hbf",
+        "latitude": 52.525,
+        "longitude": 13.369,
+        "emoji": "🚉",
+        "tags": [],
+        "identifiers": []
+      },
+      "arrivalTime": null,
+      "departureTime": "2026-01-01T10:00:00+00:00",
+      "arrivalDelay": null,
+      "departureDelay": 0
+    },
+    "destinationStop": {
+      "id": "stop-2",
+      "name": "Potsdam Hbf",
+      "location": {
+        "id": "loc-2",
+        "name": "Potsdam Hbf",
+        "latitude": 52.391,
+        "longitude": 13.067,
+        "emoji": "🚉",
+        "tags": [],
+        "identifiers": []
+      },
+      "arrivalTime": "2026-01-01T10:25:00+00:00",
+      "departureTime": null,
+      "arrivalDelay": 60,
+      "departureDelay": null
+    },
+    "trip": {
+      "id": "trip-1",
+      "foreignId": "foreign-1",
+      "foreignIdSourceUrl": "https://api.transitous.org/api",
+      "foreignIdSourceFormat": "motis",
+      "mode": "REGIONAL_RAIL",
+      "lineName": "RE1",
+      "routeLongName": null,
+      "tripShortName": null,
+      "displayName": "RE1",
+      "routeColor": null,
+      "routeTextColor": null,
+      "licenseName": null,
+      "licenseHumanName": null,
+      "licenseUrl": null,
+      "licenseAttribution": null
+    },
+    "manualDepartureTime": null,
+    "manualArrivalTime": null,
+    "travelReason": "commute",
+    "distance": 26800,
+    "duration": 1500,
+    "userGeometry": { "type": "LineString", "coordinates": [[13.369, 52.525], [13.067, 52.391]] }
+  }
+}

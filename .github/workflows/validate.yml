@@ -1,0 +1,19 @@
+name: Validate examples
+
+on: [push, pull_request]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate envelopes against schema
+        run: |
+          npx --yes -p ajv-cli@5.0.0 -p ajv-formats@3.0.1 ajv validate --spec=draft2020 -c ajv-formats \
+            -s schema/rtb-extension.v1.schema.json \
+            -d examples/location.json -d examples/transport.json
+      - name: Validate embedded envelope of the full Note
+        run: |
+          jq .rtbExtension examples/note.json > /tmp/note-envelope.json
+          npx --yes -p ajv-cli@5.0.0 -p ajv-formats@3.0.1 ajv validate --spec=draft2020 -c ajv-formats \
+            -s schema/rtb-extension.v1.schema.json -d /tmp/note-envelope.json
